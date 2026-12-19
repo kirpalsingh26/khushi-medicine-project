@@ -1,0 +1,44 @@
+# Dependencies
+node_modules/
+.venv/
+__pycache__/
+*.pyc
+
+# Builds & Outputs
+build/
+dist/
+coverage/
+.pytest_cache/
+
+# Environment Variables & Secrets
+.env
+.env.local
+.env.*
+!.env.example
+
+# Local Databases & Image Storage (Data Safety)
+data/*.db
+data/*.sqlite*
+data/stored_images/
+data/mediscan.db*
+
+# OS & Logs
+.DS_Store
+*.log
+
+# GitHub Bulk Uploader Safety Rules
+.DS_Store
+node_modules/
+.venv/
+venv/
+__pycache__/
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.p12
+*.pfx
+id_rsa*
+*credentials*
+*secrets*
